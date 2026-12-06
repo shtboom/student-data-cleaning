@@ -38,6 +38,7 @@ with open("students.csv", "r", encoding="utf-8") as file:
     print("无效记录",len(invalid_students))
     print("总记录",len(students)+len(invalid_students))
 
+
 fieldnames = ["id","name","age","score","city"]
 
 with open("cleaned_students.csv", "w", encoding="utf-8",newline="") as file:
