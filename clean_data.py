@@ -38,6 +38,9 @@ with open("students.csv", "r", encoding="utf-8") as file:
     print("无效记录",len(invalid_students))
     print("总记录",len(students)+len(invalid_students))
 
+    invalid_rate = len(invalid_students) / (len(students) + len(invalid_students)) * 100
+
+    print("无效记录占比", round(invalid_rate, 1), "%")
 
 fieldnames = ["id","name","age","score","city"]
 
