@@ -1,0 +1,101 @@
+id,name,age,score,city
+1,Alice,18,85,Beijing
+2,Bob,19,92,Shanghai
+3,Charlie,17,76,Guangzhou
+4,David,,88,Shenzhen
+5,Ella,20,105,Beijing
+6,Frank,abc,79,Shanghai
+7,,18,90,Guangzhou
+8,Helen,21,-5,Shenzhen
+9,Ian,19,88,Beijing
+10,Jack,18,95,Shanghai
+11,Ella,23,43,New york
+12,Bob,19,0,Beijing
+13,Alice,20,75,Shanghai
+14,Bob,21,2,San Francisco
+15,Alice,19,69,Ottawa
+16,David,23,29,Shanghai
+17,David,19,22,Shanghai
+18,David,20,2,Ottawa
+19,Charlie,16,19,Ottawa
+20,Charlie,17,40,Ottawa
+21,Ella,20,93,Beijing
+22,Charlie,19,22,Beijing
+23,Ella,18,99,Ottawa
+24,Charlie,19,41,Shanghai
+25,Charlie,23,34,San Francisco
+26,David,21,43,Shanghai
+27,David,18,66,New york
+28,Bob,15,48,New york
+29,Bob,16,40,Beijing
+30,Charlie,17,95,Shanghai
+31,Bob,23,73,Shanghai
+32,Ella,17,90,New york
+33,Charlie,17,38,Shanghai
+34,David,23,37,Beijing
+35,Bob,23,33,Beijing
+36,David,21,75,San Francisco
+37,Ella,23,9,New york
+38,Alice,15,41,New york
+39,David,22,13,San Francisco
+40,Ella,21,41,Beijing
+41,Bob,21,97,Ottawa
+42,Charlie,22,34,San Francisco
+43,Bob,19,1,New york
+44,Bob,18,28,Beijing
+45,David,21,51,Shanghai
+46,Charlie,23,30,Beijing
+47,Bob,16,96,Ottawa
+48,Bob,20,19,Beijing
+49,Ella,17,27,San Francisco
+50,Ella,19,25,Ottawa
+51,Alice,23,83,Shanghai
+52,Charlie,22,57,San Francisco
+53,Charlie,22,71,San Francisco
+54,Charlie,16,93,Beijing
+55,David,15,61,New york
+56,Bob,23,20,Beijing
+57,David,15,34,Beijing
+58,David,17,33,New york
+59,David,17,46,Shanghai
+60,Bob,19,29,New york
+61,Bob,17,92,Shanghai
+62,Ella,16,8,San Francisco
+63,Alice,16,83,Shanghai
+64,Ella,17,100,Shanghai
+65,David,17,98,San Francisco
+66,Bob,22,91,Beijing
+67,Alice,18,97,Ottawa
+68,Alice,20,50,Ottawa
+69,David,16,42,San Francisco
+70,Charlie,15,78,Ottawa
+71,David,19,3,Shanghai
+72,Ella,16,89,Shanghai
+73,David,22,26,New york
+74,Alice,16,64,Shanghai
+75,Charlie,22,14,San Francisco
+76,David,18,38,Beijing
+77,Alice,20,51,Shanghai
+78,Ella,19,29,New york
+79,Alice,22,34,Beijing
+80,Ella,21,52,Ottawa
+81,Alice,23,28,Shanghai
+82,David,23,98,Shanghai
+83,Alice,15,43,Beijing
+84,David,21,82,Beijing
+85,Bob,18,81,San Francisco
+86,Alice,21,18,Beijing
+87,Alice,21,81,Beijing
+88,Charlie,17,91,San Francisco
+89,Charlie,15,99,Beijing
+90,David,15,8,New york
+91,David,19,52,Shanghai
+92,Bob,21,69,Beijing
+93,Charlie,16,30,Beijing
+94,David,18,44,Ottawa
+95,Charlie,17,23,New york
+96,Ella,23,68,San Francisco
+97,David,16,78,Shanghai
+98,Alice,21,78,Ottawa
+99,David,17,23,New york
+100,Alice,22,91,Ottawa
