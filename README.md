@@ -70,3 +70,5 @@ python clean_data.py
 - Python
 - csv 模块
 - json 模块
+
+- This project is maintained with Git and GitHub.
