@@ -70,5 +70,5 @@ python clean_data.py
 - Python
 - csv 模块
 - json 模块
-
+Local version: I am learning Git.
 - This project is maintained with Git and GitHub.
